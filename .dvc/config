@@ -2,3 +2,6 @@
     remote = dagshub
 ['remote "dagshub"']
     url = https://dagshub.com/LeTuanAnhHCMUS/sentiment-dvc-data.dvc
+    auth = basic
+    user = LeTuanAnhHCMUS
+    password = 28b31e7fff7c756c7bef682b9a4c024a28a37d19
