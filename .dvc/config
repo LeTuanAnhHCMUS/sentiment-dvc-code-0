@@ -1,7 +1,4 @@
 [core]
     remote = dagshub
 ['remote "dagshub"']
-    url = https://dagshub.com/LeTuanAnhHCMUS/sentiment-dvc-data
-    auth = basic
-    user = LeTuanAnhHCMUS
-    password = 5ca9167d2b3a097310092e4107dd3f4541303bad
+    url = https://dagshub.com/LeTuanAnhHCMUS/sentiment-dvc-data.dvc
